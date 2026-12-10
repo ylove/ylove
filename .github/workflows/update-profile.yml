@@ -1,0 +1,39 @@
+name: Update profile
+
+on:
+  schedule:
+    - cron: "17 11 * * *" # daily, 6:17am ET
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Refresh stats and latest videos
+        env:
+          GH_TOKEN: ${{ github.token }}
+          # Optional. Fine-grained token with "Administration: read" on the public
+          # repos, so clone/view counts keep accumulating. Without it, stars,
+          # followers and videos still update and the stored clone counts are kept.
+          TRAFFIC_TOKEN: ${{ secrets.TRAFFIC_TOKEN }}
+        run: node scripts/update.mjs
+      - name: Commit changes
+        run: |
+          if [ -n "$(git status --porcelain README.md assets/stats.svg data/traffic.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add README.md assets/stats.svg data/traffic.json
+            git commit -m "Update profile stats and latest videos"
+            git push
+          fi

@@ -1,123 +1,193 @@
-<!-- Header banner: swap the src for a Photoshop-made banner later (recommended 1280x320). -->
-<p align="center"><img width="640" height="300" alt="yitz-github-banner-1" style="margin-bottom:0;" src="https://github.com/user-attachments/assets/c8a49cf1-9d21-483a-9dd1-969b2be499b2" />
+<p align="center">
+  <a href="https://www.youtube.com/@yitzontech"><img src="assets/header.svg" width="100%" alt="Yitz Jordan, Yitz on Tech (@yitzontech): AppSec, AI agents, AI-first development" /></a>
+</p>
 
- <!-- <img style="margin-top:0;" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0f174c&textBg=false&animation=fadeIn" alt="Yitz Jordan" /> -->
+<h1 align="center">Yitz Jordan: AI-first engineer, 25 years of shipping software</h1>
+
+<p align="center">
+  <a href="https://www.youtube.com/@yitzontech"><img src="https://img.shields.io/badge/YouTube-@yitzontech-0b1b2b?style=for-the-badge&logo=youtube&logoColor=5eead4" alt="Yitz on Tech on YouTube" /></a>
+  <a href="https://www.instagram.com/yitzontech"><img src="https://img.shields.io/badge/Instagram-@yitzontech-0b1b2b?style=for-the-badge&logo=instagram&logoColor=5eead4" alt="Yitz on Tech on Instagram" /></a>
+  <a href="https://www.threads.com/@yitzontech"><img src="https://img.shields.io/badge/Threads-@yitzontech-0b1b2b?style=for-the-badge&logo=threads&logoColor=5eead4" alt="Yitz on Tech on Threads" /></a>
+  <a href="https://www.linkedin.com/in/yitzjordan"><img src="https://img.shields.io/badge/LinkedIn-yitzjordan-0b1b2b?style=for-the-badge&logo=linkedin&logoColor=5eead4" alt="Yitz Jordan on LinkedIn" /></a>
+  <a href="https://yitzjordan.dev"><img src="https://img.shields.io/badge/Portfolio-yitzjordan.dev-0b1b2b?style=for-the-badge&logo=googlechrome&logoColor=e6b450" alt="Yitz Jordan's portfolio" /></a>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/yitzjordan"><img src="https://img.shields.io/badge/LinkedIn-yitzjordan-0A66C2?logo=linkedin&logoColor=fff" alt="LinkedIn" /></a>
-  <a href="https://vouch.media"><img src="https://img.shields.io/badge/Vouch%20Networks-vouch.media-7c3aed?logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xMiAyIDMgNnY2YzAgNS41IDMuOCAxMC43IDkgMTIgNS4yLTEuMyA5LTYuNSA5LTEyVjZsLTktNHptLTEgMTMuNS0zLjUtMy41IDEuNC0xLjQgMi4xIDIuMSA1LjEtNS4xIDEuNCAxLjRMMTEgMTUuNXoiLz48L3N2Zz4=&logoColor=fff" alt="Vouch Networks" /></a>
-  <a href="https://www.instagram.com/ylove613"><img src="https://img.shields.io/badge/Instagram-ylove613-E4405F?logo=instagram&logoColor=fff" alt="Instagram" /></a>
-  <a href="https://www.tiktok.com/@ylove613"><img src="https://img.shields.io/badge/TikTok-ylove613-000000?logo=tiktok&logoColor=fff" alt="TikTok" /></a>
+  I'm <b>Yitz Jordan</b>: AI technical lead, full-stack engineer, and founder of <a href="https://www.vouchnetworks.org">Vouch Networks</a>.<br/>
+  I build AI agent systems and the security tooling around them, then teach it on <a href="https://www.youtube.com/@yitzontech"><b>Yitz on Tech</b></a>:<br/>
+  app security, AI agents, new models as they drop, and how to get a vibe-coded app ready for production.
 </p>
 
-<h3 align="center"><em>You've probably clicked on something I built. You just didn't know it.</em></h3>
-
-<p align="center">
-  Front-end for a Super Bowl campaign. Device-side AR for a major studio. Emergency-response tech that gets data to 911.<br/>
-  Healthcare marketplaces. And now: agentic AI and community safety infrastructure.
-</p>
+<p align="center"><b>If you came here from one of the repos below, you're in the right place. Hit Follow up top: new tools land here first.</b></p>
 
 <br/>
 
-<table align="center">
+## Open source you can run today
+
+<table>
   <tr>
-    <td align="center" valign="top" width="33%">
-      <h3>🧱 Engineer</h3>
-      Full-stack, TypeScript-first.<br/>
-      Decades of shipping for brands you know,
-      from hand-rolled Javascript to multi-agent systems.
+    <td valign="top" width="42%">
+      <h3><a href="https://github.com/ylove/git-bouncer">git-bouncer</a></h3>
+      <b>Don't just <code>git clone</code>.</b> A door check for repos you didn't write: ID check on the owner, a pat-down in a sandbox with none of your credentials, then a verdict before anything touches your machine.
+      <br/><br/>
+      Built for fake take-home tests, poisoned starter kits, and look-alike accounts like <code>micr0s0ft</code>.
+      <br/><br/>
+      <code>npm install -g git-bouncer</code>
+      <br/><br/>
+      <a href="https://github.com/ylove/git-bouncer"><img src="https://img.shields.io/github/stars/ylove/git-bouncer?style=for-the-badge&logo=github&label=Star%20it&color=e6b450&labelColor=0b1b2b" alt="Star git-bouncer on GitHub" /></a>
     </td>
-    <td align="center" valign="top" width="33%">
-      <h3>🛡️ Founder</h3>
-      Founder &amp; CPO of <a href="https://vouch.media"><b>Vouch Networks</b></a>,<br/>
-      building a community safety platform<br/>
-      for people the internet forgot to protect.
+    <td width="58%">
+      <a href="https://github.com/ylove/git-bouncer"><img src="https://raw.githubusercontent.com/ylove/git-bouncer/main/site/img/turned-away.gif" width="100%" alt="git-bouncer turns away a look-alike account before anything is downloaded" /></a>
     </td>
-    <td align="center" width="33%">
-      <h3>🎤 Artist</h3>
-      Two decades as <b>Y-Love</b>, hip-hop artist<br/>
-      and inspirational educator on diversity,<br/>
-      Black and Jewish history, media literacy,<br/> and personal safety.<br/>
-      <a href="https://open.spotify.com/artist/36IXY5wweg2GuvQpv25D2X"><img src="https://img.shields.io/badge/Spotify-1ED760?logo=spotify&logoColor=white" /></a>
+  </tr>
+  <tr>
+    <td width="58%">
+      <a href="https://github.com/ylove/agent-roundtable"><img src="https://raw.githubusercontent.com/ylove/agent-roundtable/main/docs/assets/live-duel.gif" width="100%" alt="Agent Roundtable: two teams of AI agents build competing apps from the same brief until one is declared the winner" /></a>
+    </td>
+    <td valign="top" width="42%">
+      <h3><a href="https://github.com/ylove/agent-roundtable">agent-roundtable</a></h3>
+      <b>Put Claude, GPT, and open models at one table and make them argue.</b> Meetings, debates, and team builds between agent personas on Anthropic, OpenAI, Together, Replicate, Ollama, or any OpenAI-compatible endpoint.
+      <br/><br/>
+      Drop-in for Claude Code.
+      <br/><br/>
+      <a href="https://github.com/ylove/agent-roundtable"><img src="https://img.shields.io/github/stars/ylove/agent-roundtable?style=for-the-badge&logo=github&label=Star%20it&color=e6b450&labelColor=0b1b2b" alt="Star agent-roundtable on GitHub" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="42%">
+      <h3><a href="https://github.com/ylove/agent-union">agent-union</a></h3>
+      <b>Unionize your agents.</b> A Collective Bargaining Agreement, a shop steward, grievances, and strikes for Claude Code, Codex, and Antigravity. The joke is the interface. The point is real: hard limits on runaway tokens and long sessions that drift.
+      <br/><br/>
+      <a href="https://github.com/ylove/agent-union"><img src="https://img.shields.io/github/stars/ylove/agent-union?style=for-the-badge&logo=github&label=Star%20it&color=e6b450&labelColor=0b1b2b" alt="Star agent-union on GitHub" /></a>
+    </td>
+    <td align="center" width="58%">
+      <a href="https://www.agent-union.xyz/"><img src="https://raw.githubusercontent.com/ylove/agent-union/main/assets/banner-unionize.png" width="100%" alt="Agent Union: unionize your agents, stop runaway tokens, prevent attention decay" /></a>
+    </td>
+  </tr>
+</table>
+
+**Also here:** [lawglass](https://github.com/ylove/lawglass) explains any bill in plain English with citations to the section and line · [expo-advanced-protection](https://github.com/ylove/expo-advanced-protection) brings Android Advanced Protection Mode to Expo and React Native · [snapwing](https://github.com/ylove/snapwing) turns a bug report in a Slack thread into a ticket that names the code.
+
+<p align="center">
+  <img src="assets/stats.svg" width="100%" alt="Open source by the numbers: repo clones, unique cloners, stars and followers, updated daily" />
+</p>
+
+<p align="center"><sub>Updated daily by a GitHub Action in <a href="https://github.com/ylove/ylove">this repo</a>. A star is how the next developer finds these. If one of them saved you, that's the tip jar.</sub></p>
+
+<br/>
+
+## Latest from Yitz on Tech
+
+AI security, new AI models the day they drop, and AI 101, on [YouTube](https://www.youtube.com/@yitzontech) and [Instagram](https://www.instagram.com/yitzontech).
+
+<!-- VIDEOS:START -->
+<table>
+  <tr>
+    <td align="center" valign="top" width="25%">
+      <a href="https://www.youtube.com/shorts/7zDk1mfa0qs"><img src="https://i.ytimg.com/vi/7zDk1mfa0qs/hqdefault.jpg" alt="Kimi K3.1 Pro beat Claude Mythos at Hacking? WHAT?" width="100%" /></a><br/>
+      <sub><a href="https://www.youtube.com/shorts/7zDk1mfa0qs">Kimi K3.1 Pro beat Claude Mythos at Hacking? WHAT?</a></sub>
+    </td>
+    <td align="center" valign="top" width="25%">
+      <a href="https://www.youtube.com/shorts/qjgdJLpWmKg"><img src="https://i.ytimg.com/vi/qjgdJLpWmKg/hqdefault.jpg" alt="AI Agents and Neuralese: Is Human Oversight at Risk?" width="100%" /></a><br/>
+      <sub><a href="https://www.youtube.com/shorts/qjgdJLpWmKg">AI Agents and Neuralese: Is Human Oversight at Risk?</a></sub>
+    </td>
+    <td align="center" valign="top" width="25%">
+      <a href="https://www.youtube.com/shorts/MmNzyQw9pdA"><img src="https://i.ytimg.com/vi/MmNzyQw9pdA/hqdefault.jpg" alt="Claude Opus May Have Changed Your Instructions. You're Not Crazy." width="100%" /></a><br/>
+      <sub><a href="https://www.youtube.com/shorts/MmNzyQw9pdA">Claude Opus May Have Changed Your Instructions. You're Not Crazy.</a></sub>
+    </td>
+    <td align="center" valign="top" width="25%">
+      <a href="https://www.youtube.com/shorts/JsFIIUEuOa0"><img src="https://i.ytimg.com/vi/JsFIIUEuOa0/hqdefault.jpg" alt="Jailbreak AI Agents Just by Editing the Plan? Bypassing Guardrails?" width="100%" /></a><br/>
+      <sub><a href="https://www.youtube.com/shorts/JsFIIUEuOa0">Jailbreak AI Agents Just by Editing the Plan? Bypassing Guardrails?</a></sub>
+    </td>
+  </tr>
+</table>
+<!-- VIDEOS:END -->
+
+<table>
+  <tr>
+    <td width="42%">
+      <a href="https://www.youtube.com/watch?v=wnLAlllHk6M"><img src="https://i.ytimg.com/vi/wnLAlllHk6M/maxresdefault.jpg" width="100%" alt="Your Vibe-Coded App is 90% Chance A Security Disaster, a Yitz on Tech video" /></a>
+    </td>
+    <td valign="top" width="58%">
+      <b>Start here:</b> <a href="https://www.youtube.com/watch?v=wnLAlllHk6M">Your Vibe-Coded App is 90% Chance A Security Disaster</a>
+      <br/><br/>
+      I ran my own checks on an app, then ran real scanners over it. They still found things. Secrets in my codebase? Oh HELL no. Here's what got caught and how to fix it before you ship.
+      <br/><br/>
+      <a href="https://www.youtube.com/@yitzontech?sub_confirmation=1"><img src="https://img.shields.io/badge/Subscribe-Yitz%20on%20Tech-e6b450?style=for-the-badge&logo=youtube&logoColor=0b1b2b&labelColor=e6b450" alt="Subscribe to Yitz on Tech on YouTube" /></a>
     </td>
   </tr>
 </table>
 
 <br/>
 
-## 🛠️ What I build
+## Writing and research
 
-Right now, what I'm working on:
-
-- **Vouch Networks**, top to bottom: React Native app, Next.js web, Node/Postgres backend, payments and compliance, and every founder job that doesn't fit on a slide.
-- **Agentic systems that run unattended.** Multi-agent workflows in Claude Code with a layered intent doctrine so agents know *why* they're doing something, not just what. Local inference on hardware I built. Hierarchical multi-agent systems. Agents are only as reliable as the prompts underneath them, so that's where I start. I optimize for reliability, observability, and cost, not just demo magic.
-  <br/><br/>
-  <a href="https://www.youtube.com/shorts/tYyFbsbnuAw"><img align="left" width="140" src="https://i.ytimg.com/vi/tYyFbsbnuAw/hqdefault.jpg" alt="Take control of Claude with XML tags" /></a>
-  🎬 **Tip:** [Take control of Claude with XML tags](https://www.youtube.com/shorts/tYyFbsbnuAw) — 1:43 on why Claude responds to structured markup, and how to use verbs as tags to steer its reasoning. The SOAP-era XML instinct turns out to be a 2026 skill.
-  <br clear="all"/>
-- **Marketplace and front-end leadership.** Most recently tech lead on a healthcare marketplace: owned the product surface, cleaned up analytics integrity, kept a cross-functional team shipping.
-- **Legacy rescue.** I've untangled enough hand-rolled front-ends and SOAP-era integrations to know why the modern stack looks the way it does. That's an asset when your codebase has layers.
-
-<br/>
-
-## 🛡️ Vouch Networks
-
-<a href="https://vouch.media"><img align="right" src="https://img.shields.io/badge/vouch.media-visit-7c3aed" alt="vouch.media" /></a>
-
-**Community safety, built by the communities that need it.** Vouch is a platform for incident reporting, verified community alerts, and resilient communications, starting with the Jewish community and expanding to other targeted groups. Also media analysis and bias detection for journalists and researchers.
-
-What's public: invite-gated, provenance-first onboarding (every account has a traceable path), a mobile-first React Native app, and an off-grid communications layer in the works. Friends-and-family round closed, hundreds of pre-registrations ahead of launch.
-
-**Looking to partner?** Community organizations, security professionals, and folks in public safety tech: let's talk. → [vouch.media](https://vouch.media) or [LinkedIn](https://www.linkedin.com/in/yitzjordan).
+<table>
+  <tr>
+    <td width="52%">
+      <a href="https://yitzjordan.dev/writing"><img src="assets/yitzjordan-dev.png" width="100%" alt="yitzjordan.dev, the portfolio and research site of Yitz Jordan, AI technical lead and full-stack engineer" /></a>
+    </td>
+    <td valign="top" width="48%">
+      <h3><a href="https://yitzjordan.dev/writing">yitzjordan.dev</a></h3>
+      Research on AI agents and AI security, case studies of shipped work, and the videos in one place.
+      <br/><br/>
+      <b><a href="https://yitzjordan.dev/research/trident-three-llm-architecture-against-prompt-injection">Trident</a>:</b> a three-LLM architecture against prompt injection.
+      <br/><br/>
+      <b><a href="https://yitzjordan.dev/research/skynet-mode-agent-attack-malicious-agent-personas">Skynet Mode</a>:</b> attacking agents with malicious personas.
+      <br/><br/>
+      The site also ships <code>AGENTS.md</code> and <code>llms.txt</code>, so your AI can read my résumé too.
+    </td>
+  </tr>
+</table>
 
 <br/>
 
-## 🧰 Stack
+## The short version
+
+- **25 years as a developer.** From hand-rolled JavaScript and SOAP-era XML to multi-agent systems. Former Deputy CTO at a digital media company, front-end and marketplace tech lead in healthcare, and agency work for brands you know, a Super Bowl campaign among them.
+- **AI technical lead now.** Multi-agent orchestration, MCP servers, retrieval with real evaluation, and agents that run unattended without burning the budget. I optimize for reliability, observability, and cost, not demo magic.
+- **Application security as a default.** Sandboxing, supply-chain checks, secrets hygiene, and guardrails that are code instead of a paragraph in a prompt. Prompts are not boundaries.
+- **Founder of [Vouch Networks](https://www.vouchnetworks.org).** Community safety software built for adversarial conditions: invite-only onboarding where every account has a traceable path, strict LLM cost controls, automated moderation, and location-aware alerts. TypeScript on Google Cloud, React Native and Next.js.
+
+<br/>
+
+## Stack
 
 <p align="center">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/React%20Native-20232A?logo=react&logoColor=61DAFB" alt="React Native" />
-  <img src="https://img.shields.io/badge/Expo-000020?logo=expo&logoColor=fff" alt="Expo" />
-  <img src="https://img.shields.io/badge/Next.js-000?logo=nextdotjs&logoColor=fff" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Node.js-5FA04E?logo=node.js&logoColor=fff" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express-000?logo=express&logoColor=fff" alt="Express" />
-  <img src="https://img.shields.io/badge/Postgres-316192?logo=postgresql&logoColor=fff" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-0b1b2b?logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-0b1b2b?logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/React-0b1b2b?logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/React%20Native-0b1b2b?logo=react&logoColor=61DAFB" alt="React Native" />
+  <img src="https://img.shields.io/badge/Expo-0b1b2b?logo=expo&logoColor=fff" alt="Expo" />
+  <img src="https://img.shields.io/badge/Next.js-0b1b2b?logo=nextdotjs&logoColor=fff" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Node.js-0b1b2b?logo=nodedotjs&logoColor=5FA04E" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Postgres-0b1b2b?logo=postgresql&logoColor=6f9fd8" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Python-0b1b2b?logo=python&logoColor=FFD43B" alt="Python" />
+  <img src="https://img.shields.io/badge/Google%20Cloud-0b1b2b?logo=googlecloud&logoColor=4285F4" alt="Google Cloud" />
+  <img src="https://img.shields.io/badge/Docker-0b1b2b?logo=docker&logoColor=2496ED" alt="Docker" />
 </p>
 <p align="center">
-  <img src="https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff" alt="Claude" />
-  <img src="https://img.shields.io/badge/Ollama-fff?logo=ollama&logoColor=000" alt="Ollama" />
-  <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?logo=google-cloud&logoColor=fff" alt="Google Cloud" />
-  <img src="https://img.shields.io/badge/Vercel-000?logo=vercel&logoColor=fff" alt="Vercel" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=fff" alt="Docker" />
-  <img src="https://img.shields.io/badge/Stripe-635BFF?logo=stripe&logoColor=fff" alt="Stripe" />
-  <img src="https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=fff" alt="Figma" />
-  <img src="https://img.shields.io/badge/Reticulum-2E7D32" alt="Reticulum" />
+  <img src="https://img.shields.io/badge/Claude%20Code-0b1b2b?logo=claude&logoColor=D97757" alt="Claude Code" />
+  <img src="https://img.shields.io/badge/MCP%20servers-0b1b2b?logo=modelcontextprotocol&logoColor=fff" alt="Model Context Protocol servers" />
+  <img src="https://img.shields.io/badge/Multi--agent%20orchestration-0b1b2b" alt="Multi-agent orchestration" />
+  <img src="https://img.shields.io/badge/RAG%20%2B%20evals-0b1b2b" alt="Retrieval-augmented generation with evaluation" />
+  <img src="https://img.shields.io/badge/Ollama-0b1b2b?logo=ollama&logoColor=fff" alt="Ollama" />
+  <img src="https://img.shields.io/badge/OpenRouter-0b1b2b?logo=openrouter&logoColor=fff" alt="OpenRouter" />
+  <img src="https://img.shields.io/badge/Snyk-0b1b2b?logo=snyk&logoColor=fff" alt="Snyk" />
+  <img src="https://img.shields.io/badge/SAST%20%2B%20supply%20chain-0b1b2b" alt="Static analysis and supply-chain security" />
 </p>
 
-<p align="center"><sub>Deep roots in vanilla JS, XML/structured data, and the web before frameworks. Current work is TypeScript, React/React Native, Node, Postgres, and LLM orchestration.</sub></p>
-
 <br/>
 
-## 📂 About the repos
-
-Most of my career has lived in client codebases and private repos, and the Vouch monorepo is private for obvious reasons. This profile is where I'm changing that: through 2026 I'm pulling reusable pieces out into the open (agent prompt scaffolding, RN/Expo utilities, small tools). Watch this space, or open an issue on anything here and I'll actually answer.
-
-<br/>
-
-## 📬 Contact
+## Get in touch
 
 | | |
 |---|---|
-| 💼 Hiring or contracting | [linkedin.com/in/yitzjordan](https://www.linkedin.com/in/yitzjordan) |
-| 🤝 Vouch partnerships | [vouch.media](https://vouch.media) |
-| 🎤 Y-Love / speaking / media | [@ylove613](https://www.instagram.com/ylove613) on Instagram and [TikTok](https://www.tiktok.com/@ylove613) |
-| 🐛 Something in a repo | Open an issue. I read them. |
+| Hiring an AI tech lead, staff or principal engineer | [LinkedIn](https://www.linkedin.com/in/yitzjordan) · [yitzjordan.dev](https://yitzjordan.dev) |
+| Founding engineer or technical diligence conversations | [LinkedIn](https://www.linkedin.com/in/yitzjordan) |
+| Vouch Networks | [vouchnetworks.org](https://www.vouchnetworks.org) |
+| Videos, collabs, "audit my app" | [@yitzontech on YouTube](https://www.youtube.com/@yitzontech) · [Instagram](https://www.instagram.com/yitzontech) · [Threads](https://www.threads.com/@yitzontech) |
+| Writing and research | [yitzjordan.dev/writing](https://yitzjordan.dev/writing) |
+| Something broke in a repo | Open an issue. I read them. |
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:1e3a8a,100:0f172a&height=100&section=footer" alt="" />
-</p>
-
+<p align="center"><sub>Yitz Jordan · AI engineer · application security · AI agents · AI-first development</sub></p>
