@@ -50,6 +50,8 @@
       <br/><br/>
       Drop-in for Claude Code.
       <br/><br/>
+      <code>npm install -g agent-roundtable</code>
+      <br/><br/>
       <a href="https://github.com/ylove/agent-roundtable"><img src="https://img.shields.io/github/stars/ylove/agent-roundtable?style=for-the-badge&logo=github&label=Star%20it&color=e6b450&labelColor=0b1b2b" alt="Star agent-roundtable on GitHub" /></a>
     </td>
   </tr>
