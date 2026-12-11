@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 222" role="img" aria-labelledby="t">
-<title id="t">Open source by the numbers: 3,949 repo clones since Nov 25, 2026; 826 unique cloners last 14 days; 35 stars across 8 public repos; 31 followers on GitHub</title>
+<title id="t">Open source by the numbers: 3,949 repo clones since Nov 25, 2026; 826 unique cloners last 14 days; 36 stars across 8 public repos; 32 followers on GitHub</title>
 <rect width="1200" height="222" rx="22" fill="#0b1b2b"/>
 <g font-family='-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif'>
   <g transform="translate(28 28)">
@@ -19,14 +19,14 @@
   <g transform="translate(610 28)">
     <rect width="271" height="166" rx="14" fill="#0f2436" stroke="#5eead4" stroke-opacity=".22"/>
     <rect x="24" y="24" width="36" height="4" rx="2" fill="#e6b450"/>
-    <text x="24" y="86" font-size="54" font-weight="800" fill="#f2fbfa">35</text>
+    <text x="24" y="86" font-size="54" font-weight="800" fill="#f2fbfa">36</text>
     <text x="24" y="118" font-size="23" font-weight="600" fill="#d9f7f5">stars</text>
     <text x="24" y="145" font-size="19" fill="#8fb3bb">across 8 public repos</text>
   </g>
   <g transform="translate(901 28)">
     <rect width="271" height="166" rx="14" fill="#0f2436" stroke="#5eead4" stroke-opacity=".22"/>
     <rect x="24" y="24" width="36" height="4" rx="2" fill="#e6b450"/>
-    <text x="24" y="86" font-size="54" font-weight="800" fill="#f2fbfa">31</text>
+    <text x="24" y="86" font-size="54" font-weight="800" fill="#f2fbfa">32</text>
     <text x="24" y="118" font-size="23" font-weight="600" fill="#d9f7f5">followers</text>
     <text x="24" y="145" font-size="19" fill="#8fb3bb">on GitHub</text>
   </g>
