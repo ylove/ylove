@@ -86,6 +86,10 @@ AI security, new AI models the day they drop, and AI 101, on [YouTube](https://w
 <table>
   <tr>
     <td align="center" valign="top" width="25%">
+      <a href="https://www.youtube.com/shorts/nkE--aPUYkA"><img src="https://i.ytimg.com/vi/nkE--aPUYkA/hqdefault.jpg" alt="New models and features from Grafana, Meta, new transcription models" width="100%" /></a><br/>
+      <sub><a href="https://www.youtube.com/shorts/nkE--aPUYkA">New models and features from Grafana, Meta, new transcription models</a></sub>
+    </td>
+    <td align="center" valign="top" width="25%">
       <a href="https://www.youtube.com/shorts/7zDk1mfa0qs"><img src="https://i.ytimg.com/vi/7zDk1mfa0qs/hqdefault.jpg" alt="Kimi K3.1 Pro beat Claude Mythos at Hacking? WHAT?" width="100%" /></a><br/>
       <sub><a href="https://www.youtube.com/shorts/7zDk1mfa0qs">Kimi K3.1 Pro beat Claude Mythos at Hacking? WHAT?</a></sub>
     </td>
@@ -96,10 +100,6 @@ AI security, new AI models the day they drop, and AI 101, on [YouTube](https://w
     <td align="center" valign="top" width="25%">
       <a href="https://www.youtube.com/shorts/MmNzyQw9pdA"><img src="https://i.ytimg.com/vi/MmNzyQw9pdA/hqdefault.jpg" alt="Claude Opus May Have Changed Your Instructions. You're Not Crazy." width="100%" /></a><br/>
       <sub><a href="https://www.youtube.com/shorts/MmNzyQw9pdA">Claude Opus May Have Changed Your Instructions. You're Not Crazy.</a></sub>
-    </td>
-    <td align="center" valign="top" width="25%">
-      <a href="https://www.youtube.com/shorts/JsFIIUEuOa0"><img src="https://i.ytimg.com/vi/JsFIIUEuOa0/hqdefault.jpg" alt="Jailbreak AI Agents Just by Editing the Plan? Bypassing Guardrails?" width="100%" /></a><br/>
-      <sub><a href="https://www.youtube.com/shorts/JsFIIUEuOa0">Jailbreak AI Agents Just by Editing the Plan? Bypassing Guardrails?</a></sub>
     </td>
   </tr>
 </table>
