@@ -86,6 +86,10 @@ AI security, new AI models the day they drop, and AI 101, on [YouTube](https://w
 <table>
   <tr>
     <td align="center" valign="top" width="25%">
+      <a href="https://www.youtube.com/shorts/gBivHDaZk-E"><img src="https://i.ytimg.com/vi/gBivHDaZk-E/hqdefault.jpg" alt="Claude AI Research: How Removing One Word Can Change Everything" width="100%" /></a><br/>
+      <sub><a href="https://www.youtube.com/shorts/gBivHDaZk-E">Claude AI Research: How Removing One Word Can Change Everything</a></sub>
+    </td>
+    <td align="center" valign="top" width="25%">
       <a href="https://www.youtube.com/shorts/nkE--aPUYkA"><img src="https://i.ytimg.com/vi/nkE--aPUYkA/hqdefault.jpg" alt="New models and features from Grafana, Meta, new transcription models" width="100%" /></a><br/>
       <sub><a href="https://www.youtube.com/shorts/nkE--aPUYkA">New models and features from Grafana, Meta, new transcription models</a></sub>
     </td>
@@ -96,10 +100,6 @@ AI security, new AI models the day they drop, and AI 101, on [YouTube](https://w
     <td align="center" valign="top" width="25%">
       <a href="https://www.youtube.com/shorts/qjgdJLpWmKg"><img src="https://i.ytimg.com/vi/qjgdJLpWmKg/hqdefault.jpg" alt="AI Agents and Neuralese: Is Human Oversight at Risk?" width="100%" /></a><br/>
       <sub><a href="https://www.youtube.com/shorts/qjgdJLpWmKg">AI Agents and Neuralese: Is Human Oversight at Risk?</a></sub>
-    </td>
-    <td align="center" valign="top" width="25%">
-      <a href="https://www.youtube.com/shorts/MmNzyQw9pdA"><img src="https://i.ytimg.com/vi/MmNzyQw9pdA/hqdefault.jpg" alt="Claude Opus May Have Changed Your Instructions. You're Not Crazy." width="100%" /></a><br/>
-      <sub><a href="https://www.youtube.com/shorts/MmNzyQw9pdA">Claude Opus May Have Changed Your Instructions. You're Not Crazy.</a></sub>
     </td>
   </tr>
 </table>
