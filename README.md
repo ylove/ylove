@@ -86,20 +86,20 @@ AI security, new AI models the day they drop, and AI 101, on [YouTube](https://w
 <table>
   <tr>
     <td align="center" valign="top" width="25%">
+      <a href="https://www.youtube.com/shorts/ADHbLfvBRjk"><img src="https://i.ytimg.com/vi/ADHbLfvBRjk/hqdefault.jpg" alt="New vulnerability hides malicious MCP servers in pull request review links?" width="100%" /></a><br/>
+      <sub><a href="https://www.youtube.com/shorts/ADHbLfvBRjk">New vulnerability hides malicious MCP servers in pull request review links?</a></sub>
+    </td>
+    <td align="center" valign="top" width="25%">
+      <a href="https://www.youtube.com/shorts/Vc3x8sy4nTs"><img src="https://i.ytimg.com/vi/Vc3x8sy4nTs/hqdefault.jpg" alt="Developers heads up: AI Hulud and Vite vulnerabilities" width="100%" /></a><br/>
+      <sub><a href="https://www.youtube.com/shorts/Vc3x8sy4nTs">Developers heads up: AI Hulud and Vite vulnerabilities</a></sub>
+    </td>
+    <td align="center" valign="top" width="25%">
       <a href="https://www.youtube.com/shorts/65jAublmSaU"><img src="https://i.ytimg.com/vi/65jAublmSaU/hqdefault.jpg" alt="NEW: ChatGPT Skydive for MacOS - and new security risks" width="100%" /></a><br/>
       <sub><a href="https://www.youtube.com/shorts/65jAublmSaU">NEW: ChatGPT Skydive for MacOS - and new security risks</a></sub>
     </td>
     <td align="center" valign="top" width="25%">
       <a href="https://www.youtube.com/shorts/RdOSSEn1wQQ"><img src="https://i.ytimg.com/vi/RdOSSEn1wQQ/hqdefault.jpg" alt="Don't rely on AI for route planning. Talk to a human." width="100%" /></a><br/>
       <sub><a href="https://www.youtube.com/shorts/RdOSSEn1wQQ">Don't rely on AI for route planning. Talk to a human.</a></sub>
-    </td>
-    <td align="center" valign="top" width="25%">
-      <a href="https://www.youtube.com/shorts/gBivHDaZk-E"><img src="https://i.ytimg.com/vi/gBivHDaZk-E/hqdefault.jpg" alt="Claude AI Research: How Removing One Word Can Change Everything" width="100%" /></a><br/>
-      <sub><a href="https://www.youtube.com/shorts/gBivHDaZk-E">Claude AI Research: How Removing One Word Can Change Everything</a></sub>
-    </td>
-    <td align="center" valign="top" width="25%">
-      <a href="https://www.youtube.com/shorts/nkE--aPUYkA"><img src="https://i.ytimg.com/vi/nkE--aPUYkA/hqdefault.jpg" alt="New models and features from Grafana, Meta, new transcription models" width="100%" /></a><br/>
-      <sub><a href="https://www.youtube.com/shorts/nkE--aPUYkA">New models and features from Grafana, Meta, new transcription models</a></sub>
     </td>
   </tr>
 </table>
