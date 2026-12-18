@@ -86,20 +86,20 @@ AI security, new AI models the day they drop, and AI 101, on [YouTube](https://w
 <table>
   <tr>
     <td align="center" valign="top" width="25%">
+      <a href="https://www.youtube.com/watch?v=sKxGOqFVuPo"><img src="https://i.ytimg.com/vi/sKxGOqFVuPo/hqdefault.jpg" alt="Yitz on Tech Broadcast" width="100%" /></a><br/>
+      <sub><a href="https://www.youtube.com/watch?v=sKxGOqFVuPo">Yitz on Tech Broadcast</a></sub>
+    </td>
+    <td align="center" valign="top" width="25%">
+      <a href="https://www.youtube.com/shorts/OoJj09DIfho"><img src="https://i.ytimg.com/vi/OoJj09DIfho/hqdefault.jpg" alt="New security vulnerabilities: Skill Rotsquatting and MCP tools" width="100%" /></a><br/>
+      <sub><a href="https://www.youtube.com/shorts/OoJj09DIfho">New security vulnerabilities: Skill Rotsquatting and MCP tools</a></sub>
+    </td>
+    <td align="center" valign="top" width="25%">
       <a href="https://www.youtube.com/shorts/G0H_cvjTbSI"><img src="https://i.ytimg.com/vi/G0H_cvjTbSI/hqdefault.jpg" alt="Claude Auto Mode and HuggingFace vulnerabilities - stay aware" width="100%" /></a><br/>
       <sub><a href="https://www.youtube.com/shorts/G0H_cvjTbSI">Claude Auto Mode and HuggingFace vulnerabilities - stay aware</a></sub>
     </td>
     <td align="center" valign="top" width="25%">
       <a href="https://www.youtube.com/shorts/ADHbLfvBRjk"><img src="https://i.ytimg.com/vi/ADHbLfvBRjk/hqdefault.jpg" alt="New vulnerability hides malicious MCP servers in pull request review links?" width="100%" /></a><br/>
       <sub><a href="https://www.youtube.com/shorts/ADHbLfvBRjk">New vulnerability hides malicious MCP servers in pull request review links?</a></sub>
-    </td>
-    <td align="center" valign="top" width="25%">
-      <a href="https://www.youtube.com/shorts/Vc3x8sy4nTs"><img src="https://i.ytimg.com/vi/Vc3x8sy4nTs/hqdefault.jpg" alt="Developers heads up: AI Hulud and Vite vulnerabilities" width="100%" /></a><br/>
-      <sub><a href="https://www.youtube.com/shorts/Vc3x8sy4nTs">Developers heads up: AI Hulud and Vite vulnerabilities</a></sub>
-    </td>
-    <td align="center" valign="top" width="25%">
-      <a href="https://www.youtube.com/shorts/65jAublmSaU"><img src="https://i.ytimg.com/vi/65jAublmSaU/hqdefault.jpg" alt="NEW: ChatGPT Skydive for MacOS - and new security risks" width="100%" /></a><br/>
-      <sub><a href="https://www.youtube.com/shorts/65jAublmSaU">NEW: ChatGPT Skydive for MacOS - and new security risks</a></sub>
     </td>
   </tr>
 </table>
