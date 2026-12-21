@@ -86,6 +86,10 @@ AI security, new AI models the day they drop, and AI 101, on [YouTube](https://w
 <table>
   <tr>
     <td align="center" valign="top" width="25%">
+      <a href="https://www.youtube.com/shorts/5d7bbkHDwgs"><img src="https://i.ytimg.com/vi/5d7bbkHDwgs/hqdefault.jpg" alt="Anthropic safeguards are impacting you, it's not you" width="100%" /></a><br/>
+      <sub><a href="https://www.youtube.com/shorts/5d7bbkHDwgs">Anthropic safeguards are impacting you, it's not you</a></sub>
+    </td>
+    <td align="center" valign="top" width="25%">
       <a href="https://www.youtube.com/watch?v=sKxGOqFVuPo"><img src="https://i.ytimg.com/vi/sKxGOqFVuPo/hqdefault.jpg" alt="Yitz on Tech Broadcast" width="100%" /></a><br/>
       <sub><a href="https://www.youtube.com/watch?v=sKxGOqFVuPo">Yitz on Tech Broadcast</a></sub>
     </td>
@@ -96,10 +100,6 @@ AI security, new AI models the day they drop, and AI 101, on [YouTube](https://w
     <td align="center" valign="top" width="25%">
       <a href="https://www.youtube.com/shorts/G0H_cvjTbSI"><img src="https://i.ytimg.com/vi/G0H_cvjTbSI/hqdefault.jpg" alt="Claude Auto Mode and HuggingFace vulnerabilities - stay aware" width="100%" /></a><br/>
       <sub><a href="https://www.youtube.com/shorts/G0H_cvjTbSI">Claude Auto Mode and HuggingFace vulnerabilities - stay aware</a></sub>
-    </td>
-    <td align="center" valign="top" width="25%">
-      <a href="https://www.youtube.com/shorts/ADHbLfvBRjk"><img src="https://i.ytimg.com/vi/ADHbLfvBRjk/hqdefault.jpg" alt="New vulnerability hides malicious MCP servers in pull request review links?" width="100%" /></a><br/>
-      <sub><a href="https://www.youtube.com/shorts/ADHbLfvBRjk">New vulnerability hides malicious MCP servers in pull request review links?</a></sub>
     </td>
   </tr>
 </table>
