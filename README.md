@@ -86,20 +86,20 @@ AI security, new AI models the day they drop, and AI 101, on [YouTube](https://w
 <table>
   <tr>
     <td align="center" valign="top" width="25%">
+      <a href="https://www.youtube.com/shorts/LrrmSgg0EKk"><img src="https://i.ytimg.com/vi/LrrmSgg0EKk/hqdefault.jpg" alt="NO MFA in 2026? Okta shows - state entities are getting in easy" width="100%" /></a><br/>
+      <sub><a href="https://www.youtube.com/shorts/LrrmSgg0EKk">NO MFA in 2026? Okta shows - state entities are getting in easy</a></sub>
+    </td>
+    <td align="center" valign="top" width="25%">
+      <a href="https://www.youtube.com/shorts/I7tVWtqY4FM"><img src="https://i.ytimg.com/vi/I7tVWtqY4FM/hqdefault.jpg" alt="Being dependent on only one model? Get model agnostic ASAP." width="100%" /></a><br/>
+      <sub><a href="https://www.youtube.com/shorts/I7tVWtqY4FM">Being dependent on only one model? Get model agnostic ASAP.</a></sub>
+    </td>
+    <td align="center" valign="top" width="25%">
       <a href="https://www.youtube.com/shorts/5d7bbkHDwgs"><img src="https://i.ytimg.com/vi/5d7bbkHDwgs/hqdefault.jpg" alt="Anthropic safeguards are impacting you, it's not you" width="100%" /></a><br/>
       <sub><a href="https://www.youtube.com/shorts/5d7bbkHDwgs">Anthropic safeguards are impacting you, it's not you</a></sub>
     </td>
     <td align="center" valign="top" width="25%">
       <a href="https://www.youtube.com/watch?v=sKxGOqFVuPo"><img src="https://i.ytimg.com/vi/sKxGOqFVuPo/hqdefault.jpg" alt="Yitz on Tech Broadcast" width="100%" /></a><br/>
       <sub><a href="https://www.youtube.com/watch?v=sKxGOqFVuPo">Yitz on Tech Broadcast</a></sub>
-    </td>
-    <td align="center" valign="top" width="25%">
-      <a href="https://www.youtube.com/shorts/OoJj09DIfho"><img src="https://i.ytimg.com/vi/OoJj09DIfho/hqdefault.jpg" alt="New security vulnerabilities: Skill Rotsquatting and MCP tools" width="100%" /></a><br/>
-      <sub><a href="https://www.youtube.com/shorts/OoJj09DIfho">New security vulnerabilities: Skill Rotsquatting and MCP tools</a></sub>
-    </td>
-    <td align="center" valign="top" width="25%">
-      <a href="https://www.youtube.com/shorts/G0H_cvjTbSI"><img src="https://i.ytimg.com/vi/G0H_cvjTbSI/hqdefault.jpg" alt="Claude Auto Mode and HuggingFace vulnerabilities - stay aware" width="100%" /></a><br/>
-      <sub><a href="https://www.youtube.com/shorts/G0H_cvjTbSI">Claude Auto Mode and HuggingFace vulnerabilities - stay aware</a></sub>
     </td>
   </tr>
 </table>
