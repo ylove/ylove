@@ -86,20 +86,20 @@ AI security, new AI models the day they drop, and AI 101, on [YouTube](https://w
 <table>
   <tr>
     <td align="center" valign="top" width="25%">
+      <a href="https://www.youtube.com/shorts/_M12VqtETWs"><img src="https://i.ytimg.com/vi/_M12VqtETWs/hqdefault.jpg" alt="The new Anthropic report from METR - lesson in system architecture" width="100%" /></a><br/>
+      <sub><a href="https://www.youtube.com/shorts/_M12VqtETWs">The new Anthropic report from METR - lesson in system architecture</a></sub>
+    </td>
+    <td align="center" valign="top" width="25%">
       <a href="https://www.youtube.com/shorts/IzP6jYD8gto"><img src="https://i.ytimg.com/vi/IzP6jYD8gto/hqdefault.jpg" alt="&quot;Harness Tax&quot; can add up to 5x the API cost?" width="100%" /></a><br/>
       <sub><a href="https://www.youtube.com/shorts/IzP6jYD8gto">&quot;Harness Tax&quot; can add up to 5x the API cost?</a></sub>
     </td>
     <td align="center" valign="top" width="25%">
-      <a href="https://www.youtube.com/shorts/LrrmSgg0EKk"><img src="https://i.ytimg.com/vi/LrrmSgg0EKk/hqdefault.jpg" alt="NO MFA in 2026? Okta shows - state entities are getting in easy" width="100%" /></a><br/>
-      <sub><a href="https://www.youtube.com/shorts/LrrmSgg0EKk">NO MFA in 2026? Okta shows - state entities are getting in easy</a></sub>
+      <a href="https://www.youtube.com/shorts/LrrmSgg0EKk"><img src="https://i.ytimg.com/vi/LrrmSgg0EKk/hqdefault.jpg" alt="Hackers are already inside, is MFA TURNED ON?" width="100%" /></a><br/>
+      <sub><a href="https://www.youtube.com/shorts/LrrmSgg0EKk">Hackers are already inside, is MFA TURNED ON?</a></sub>
     </td>
     <td align="center" valign="top" width="25%">
       <a href="https://www.youtube.com/shorts/I7tVWtqY4FM"><img src="https://i.ytimg.com/vi/I7tVWtqY4FM/hqdefault.jpg" alt="Being dependent on only one model? Get model agnostic ASAP." width="100%" /></a><br/>
       <sub><a href="https://www.youtube.com/shorts/I7tVWtqY4FM">Being dependent on only one model? Get model agnostic ASAP.</a></sub>
-    </td>
-    <td align="center" valign="top" width="25%">
-      <a href="https://www.youtube.com/shorts/5d7bbkHDwgs"><img src="https://i.ytimg.com/vi/5d7bbkHDwgs/hqdefault.jpg" alt="Anthropic safeguards are impacting you, it's not you" width="100%" /></a><br/>
-      <sub><a href="https://www.youtube.com/shorts/5d7bbkHDwgs">Anthropic safeguards are impacting you, it's not you</a></sub>
     </td>
   </tr>
 </table>
