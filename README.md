@@ -86,6 +86,10 @@ AI security, new AI models the day they drop, and AI 101, on [YouTube](https://w
 <table>
   <tr>
     <td align="center" valign="top" width="25%">
+      <a href="https://www.youtube.com/watch?v=EthhcHt9KVI"><img src="https://i.ytimg.com/vi/EthhcHt9KVI/hqdefault.jpg" alt="Stop Trusting AI Agents: Enforce Runtime Rules" width="100%" /></a><br/>
+      <sub><a href="https://www.youtube.com/watch?v=EthhcHt9KVI">Stop Trusting AI Agents: Enforce Runtime Rules</a></sub>
+    </td>
+    <td align="center" valign="top" width="25%">
       <a href="https://www.youtube.com/shorts/_M12VqtETWs"><img src="https://i.ytimg.com/vi/_M12VqtETWs/hqdefault.jpg" alt="The new Anthropic report from METR - lesson in system architecture" width="100%" /></a><br/>
       <sub><a href="https://www.youtube.com/shorts/_M12VqtETWs">The new Anthropic report from METR - lesson in system architecture</a></sub>
     </td>
@@ -96,10 +100,6 @@ AI security, new AI models the day they drop, and AI 101, on [YouTube](https://w
     <td align="center" valign="top" width="25%">
       <a href="https://www.youtube.com/shorts/LrrmSgg0EKk"><img src="https://i.ytimg.com/vi/LrrmSgg0EKk/hqdefault.jpg" alt="Hackers are already inside, is MFA TURNED ON?" width="100%" /></a><br/>
       <sub><a href="https://www.youtube.com/shorts/LrrmSgg0EKk">Hackers are already inside, is MFA TURNED ON?</a></sub>
-    </td>
-    <td align="center" valign="top" width="25%">
-      <a href="https://www.youtube.com/shorts/I7tVWtqY4FM"><img src="https://i.ytimg.com/vi/I7tVWtqY4FM/hqdefault.jpg" alt="Being dependent on only one model? Get model agnostic ASAP." width="100%" /></a><br/>
-      <sub><a href="https://www.youtube.com/shorts/I7tVWtqY4FM">Being dependent on only one model? Get model agnostic ASAP.</a></sub>
     </td>
   </tr>
 </table>
