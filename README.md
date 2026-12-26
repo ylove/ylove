@@ -86,8 +86,8 @@ AI security, new AI models the day they drop, and AI 101, on [YouTube](https://w
 <table>
   <tr>
     <td align="center" valign="top" width="25%">
-      <a href="https://www.youtube.com/watch?v=EthhcHt9KVI"><img src="https://i.ytimg.com/vi/EthhcHt9KVI/hqdefault.jpg" alt="Stop Trusting AI Agents: Enforce Runtime Rules" width="100%" /></a><br/>
-      <sub><a href="https://www.youtube.com/watch?v=EthhcHt9KVI">Stop Trusting AI Agents: Enforce Runtime Rules</a></sub>
+      <a href="https://www.youtube.com/watch?v=EthhcHt9KVI"><img src="https://i.ytimg.com/vi/EthhcHt9KVI/hqdefault.jpg" alt="Don't Just Prompt Your AI - Enforce These Runtime Rules" width="100%" /></a><br/>
+      <sub><a href="https://www.youtube.com/watch?v=EthhcHt9KVI">Don't Just Prompt Your AI - Enforce These Runtime Rules</a></sub>
     </td>
     <td align="center" valign="top" width="25%">
       <a href="https://www.youtube.com/shorts/_M12VqtETWs"><img src="https://i.ytimg.com/vi/_M12VqtETWs/hqdefault.jpg" alt="The new Anthropic report from METR - lesson in system architecture" width="100%" /></a><br/>
