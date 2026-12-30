@@ -86,6 +86,10 @@ AI security, new AI models the day they drop, and AI 101, on [YouTube](https://w
 <table>
   <tr>
     <td align="center" valign="top" width="25%">
+      <a href="https://www.youtube.com/shorts/DiQJiixBhEU"><img src="https://i.ytimg.com/vi/DiQJiixBhEU/hqdefault.jpg" alt="CYBERATTACK AT GOOGLE: Gemini 4 Carbon and Hydrogen Code Reportedly Stolen" width="100%" /></a><br/>
+      <sub><a href="https://www.youtube.com/shorts/DiQJiixBhEU">CYBERATTACK AT GOOGLE: Gemini 4 Carbon and Hydrogen Code Reportedly Stolen</a></sub>
+    </td>
+    <td align="center" valign="top" width="25%">
       <a href="https://www.youtube.com/shorts/zoF3i4bkFoI"><img src="https://i.ytimg.com/vi/zoF3i4bkFoI/hqdefault.jpg" alt="USpace AI Builds 3D Worlds From Video in Real Time" width="100%" /></a><br/>
       <sub><a href="https://www.youtube.com/shorts/zoF3i4bkFoI">USpace AI Builds 3D Worlds From Video in Real Time</a></sub>
     </td>
@@ -96,10 +100,6 @@ AI security, new AI models the day they drop, and AI 101, on [YouTube](https://w
     <td align="center" valign="top" width="25%">
       <a href="https://www.youtube.com/shorts/p8R1Z_4vb2o"><img src="https://i.ytimg.com/vi/p8R1Z_4vb2o/hqdefault.jpg" alt="Context rot is a real cause of errors. Claude Code might be adding to it" width="100%" /></a><br/>
       <sub><a href="https://www.youtube.com/shorts/p8R1Z_4vb2o">Context rot is a real cause of errors. Claude Code might be adding to it</a></sub>
-    </td>
-    <td align="center" valign="top" width="25%">
-      <a href="https://www.youtube.com/watch?v=EthhcHt9KVI"><img src="https://i.ytimg.com/vi/EthhcHt9KVI/hqdefault.jpg" alt="Don't Just Prompt Your AI - Enforce These Runtime Rules" width="100%" /></a><br/>
-      <sub><a href="https://www.youtube.com/watch?v=EthhcHt9KVI">Don't Just Prompt Your AI - Enforce These Runtime Rules</a></sub>
     </td>
   </tr>
 </table>
